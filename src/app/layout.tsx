@@ -1,15 +1,11 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type {Metadata} from "next";
+import {Lato} from "next/font/google";
 import "./globals.css";
+import SiteLayouts from "./layouts/site-layouts";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const latoFonts = Lato({
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["100", "300", "400", "700", "900"],
 });
 
 export const metadata: Metadata = {
@@ -23,11 +19,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en" className={`${latoFonts.className} h-full antialiased`}>
+      <body className="bg-black text-white">
+        <SiteLayouts>{children}</SiteLayouts>
+      </body>
     </html>
   );
 }
