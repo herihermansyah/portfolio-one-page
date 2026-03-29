@@ -13,6 +13,7 @@ import {FaCss3Alt} from "react-icons/fa";
 import {RiNextjsLine} from "react-icons/ri";
 import {FaReact} from "react-icons/fa";
 import {RiTailwindCssFill} from "react-icons/ri";
+import SocialMedia from "../ui/social-media";
 
 function Home() {
   return (
@@ -117,6 +118,14 @@ function Home() {
             className="w-75 h-75 md:w-125 md:h-125 absolute -right-30 -bottom-20 rounded-full bg-linear-10 via-orange-400/70 blur-[200px] md:blur-[350px]"
           ></motion.div>
         </div>
+        <motion.div
+          initial={{y: -200, opacity: 0}}
+          animate={{y: 0, opacity: 1}}
+          transition={{delay: 0.6}}
+          className="animate-[bounce_25s_infinite] absolute bottom-10 z-40 left-1/4"
+        >
+          <SocialMedia />
+        </motion.div>
       </div>
     </div>
   );
