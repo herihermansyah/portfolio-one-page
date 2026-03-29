@@ -122,7 +122,7 @@ function Home() {
           initial={{y: -200, opacity: 0}}
           animate={{y: 0, opacity: 1}}
           transition={{delay: 0.6}}
-          className="animate-[bounce_25s_infinite] absolute bottom-10 z-40 left-1/4"
+          className="animate-[bounce_25s_infinite] absolute bottom-10 z-40 left-1/2"
         >
           <SocialMedia />
         </motion.div>
